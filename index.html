@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Typing Master AI | Hindi & English Typing Coach</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">⌨</span><div><strong>Typing Master AI</strong><small>Hindi & English Typing Coach</small></div></div>
+    <nav><a href="#dashboard">Dashboard</a><a href="#practice">Practice</a><a href="#test">Typing Test</a><a href="#plan">30-Day Plan</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR PERSONAL TYPING TRAINER</span>
+        <h1>टाइपिंग में बनें <em>प्रोफेशनल</em></h1>
+        <p>हिंदी और English typing सीखें — सही finger placement, बेहतर accuracy और measurable speed के साथ।</p>
+        <a class="primary-btn" href="#onboarding">अपनी ट्रेनिंग शुरू करें <span>→</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="keyboard-card"><div class="keyboard-title">PRACTICE. IMPROVE. MASTER.</div>
+          <div class="key-row"><i>Q</i><i>W</i><i>E</i><i>R</i><i>T</i><i>Y</i><i>U</i><i>I</i><i>O</i><i>P</i></div>
+          <div class="key-row indent"><i>A</i><i>S</i><i>D</i><i>F</i><i>G</i><i>H</i><i>J</i><i>K</i><i>L</i></div>
+          <div class="key-row indent2"><i>Z</i><i>X</i><i>C</i><i>V</i><i>B</i><i>N</i><i>M</i></div>
+          <div class="space-key"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section">
+      <div class="section-heading"><div><span class="eyebrow">YOUR PROGRESS</span><h2>Performance Dashboard</h2></div><span class="pill">इस डिवाइस पर सेव</span></div>
+      <div class="stats-grid">
+        <article class="stat-card"><span>English Best</span><strong id="bestEnglish">—</strong><small>WPM</small></article>
+        <article class="stat-card"><span>Hindi Best</span><strong id="bestHindi">—</strong><small>शब्द/मिनट</small></article>
+        <article class="stat-card"><span>Last Accuracy</span><strong id="lastAccuracy">—</strong><small>सटीकता</small></article>
+        <article class="stat-card"><span>Tests Completed</span><strong id="testsDone">0</strong><small>कुल टेस्ट</small></article>
+      </div>
+    </section>
+
+    <section id="onboarding" class="section panel">
+      <div class="section-heading"><div><span class="eyebrow">PERSONAL SETUP</span><h2>पहले अपनी जानकारी दें</h2></div></div>
+      <p class="muted">आपके जवाबों के आधार पर अभ्यास चुना जाएगा। आप इन्हें बाद में बदल सकते हैं।</p>
+      <div class="setup-grid">
+        <label>1. क्या सीखना चाहते हैं?
+          <select id="language"><option value="both">हिंदी और English दोनों</option><option value="hi">केवल हिंदी</option><option value="en">केवल English</option></select>
+        </label>
+        <label>2. हिंदी Keyboard Layout
+          <select id="layout"><option value="inscript">Hindi Inscript</option><option value="remington">Remington Gail / Typewriter</option><option value="unknown">अभी तय नहीं किया</option><option value="none">केवल English</option></select>
+        </label>
+        <label>3. अभी आपकी typing speed कितनी है?
+          <select id="speed"><option value="unknown">अभी पता नहीं</option><option value="0-10">0–10 WPM</option><option value="10-20">10–20 WPM</option><option value="20-30">20–30 WPM</option><option value="30-40">30–40 WPM</option><option value="40+">40+ WPM</option></select>
+        </label>
+        <label>4. आपका वर्तमान स्तर
+          <select id="level"><option value="beginner">Beginner — बिल्कुल शुरुआत</option><option value="basic">Basic — थोड़ी typing आती है</option><option value="intermediate">Intermediate — paragraph टाइप कर लेता/लेती हूँ</option><option value="advanced">Advanced — speed और accuracy बढ़ानी है</option></select>
+        </label>
+      </div>
+      <button class="primary-btn" id="saveProfile">मेरी ट्रेनिंग सेट करें →</button>
+      <p id="profileMessage" class="success-message" aria-live="polite"></p>
+      <div class="tip-box"><strong>हिंदी layout के बारे में:</strong> Inscript और Remington अलग key mappings हैं। इस वेबसाइट में layout चुनने से अभ्यास सामग्री और निर्देश बदलते हैं; वास्तविक अक्षर टाइप करने के लिए अपने कंप्यूटर/मोबाइल में वही Hindi keyboard/input method सक्रिय करें। Mangal एक Unicode font है, keyboard layout नहीं।</div>
+    </section>
+
+    <section id="practice" class="section">
+      <div class="section-heading"><div><span class="eyebrow">DAILY TRAINING</span><h2>आज का अभ्यास</h2></div><span class="pill">कुल 50 मिनट</span></div>
+      <div class="routine-grid">
+        <div class="routine-item"><b>05 min</b><span>Warm-up</span><small>हल्की typing और posture</small></div>
+        <div class="routine-item"><b>10 min</b><span>Finger drills</span><small>Home row और key reach</small></div>
+        <div class="routine-item"><b>10 min</b><span>Word practice</span><small>सही शब्द और rhythm</small></div>
+        <div class="routine-item"><b>10 min</b><span>Sentence practice</span><small>Capital, punctuation, मात्रा</small></div>
+        <div class="routine-item"><b>10 min</b><span>Paragraph</span><small>लगातार typing</small></div>
+        <div class="routine-item"><b>05 min</b><span>Typing test</span><small>आज का score जाँचें</small></div>
+      </div>
+      <div class="practice-panel panel">
+        <div class="practice-controls">
+          <label>भाषा <select id="practiceLanguage"><option value="en">English</option><option value="hi">हिंदी</option></select></label>
+          <label>अभ्यास <select id="practiceType"><option value="warmup">Warm-up</option><option value="words">Words</option><option value="sentences">Sentences</option><option value="paragraph">Paragraph</option><option value="office">सरकारी कार्यालय</option></select></label>
+          <label>समय <select id="practiceDuration"><option value="5">5 मिनट</option><option value="10">10 मिनट</option><option value="15">15 मिनट</option></select></label>
+        </div>
+        <div class="passage" id="practiceText">The quick brown fox jumps over the lazy dog. Practice slowly and focus on accuracy.</div>
+        <textarea id="practiceInput" placeholder="यहाँ देखकर टाइप करें..." spellcheck="false"></textarea>
+        <div class="practice-footer"><span id="practiceCount">0 characters typed</span><button class="secondary-btn" id="newPractice">नया अभ्यास</button></div>
+      </div>
+      <div class="tip-box"><strong>Finger placement:</strong> English QWERTY में बायाँ हाथ A-S-D-F और दायाँ हाथ J-K-L-; पर रखें। दोनों अंगूठे Spacebar के लिए। F और J की उभरी हुई निशानी से home position पहचानें। कंधे ढीले रखें और कलाई सीधी रखें।</div>
+    </section>
+
+    <section id="test" class="section panel">
+      <div class="section-heading"><div><span class="eyebrow">EXAM MODE</span><h2>Typing Test</h2></div><span class="pill">Live result</span></div>
+      <div class="test-controls">
+        <label>भाषा <select id="testLanguage"><option value="en">English</option><option value="hi">हिंदी</option></select></label>
+        <label>समय <select id="testDuration"><option value="1">1 मिनट</option><option value="3">3 मिनट</option><option value="5">5 मिनट</option><option value="10">10 मिनट</option></select></label>
+        <label>हिंदी मापन <select id="hindiMetric"><option value="word">शब्द-आधारित (space-separated)</option><option value="char">अक्षर-आधारित (characters)</option></select></label>
+      </div>
+      <div class="test-status"><div><span class="muted">समय शेष</span><strong id="timer">01:00</strong></div><div><span class="muted">स्थिति</span><strong id="testState">शुरू करने के लिए तैयार</strong></div></div>
+      <div id="testPassage" class="passage">A good typist builds accuracy first and speed follows with regular practice.</div>
+      <textarea id="testInput" placeholder="Start दबाएँ, फिर passage टाइप करें..." spellcheck="false" disabled></textarea>
+      <div class="test-actions"><button class="primary-btn" id="startTest">Start Test</button><button class="secondary-btn" id="resetTest">Reset</button></div>
+      <div id="result" class="result-box" hidden>
+        <h3>आपका टेस्ट परिणाम</h3>
+        <div class="result-grid">
+          <div><small>Gross speed</small><strong id="gross">—</strong></div>
+          <div><small>Net speed</small><strong id="net">—</strong></div>
+          <div><small>Accuracy</small><strong id="accuracy">—</strong></div>
+          <div><small>Total words</small><strong id="totalWords">—</strong></div>
+          <div><small>Correct words</small><strong id="correctWords">—</strong></div>
+          <div><small>Incorrect words</small><strong id="incorrectWords">—</strong></div>
+        </div>
+        <p id="mistakes" class="muted"></p><p id="advice"></p>
+      </div>
+      <p class="tiny-note">मापन: English में WPM = typed characters ÷ 5 ÷ minutes; Net WPM = Gross WPM × accuracy। हिंदी word mode में whitespace से अलग शब्द/मिनट; character mode में characters/minute (CPM) दिखेगा। यह browser-based practice estimate है, किसी सरकारी परीक्षा का आधिकारिक score नहीं।</p>
+    </section>
+
+    <section id="plan" class="section">
+      <div class="section-heading"><div><span class="eyebrow">30-DAY ROADMAP</span><h2>आपका 30-दिन का प्रशिक्षण प्लान</h2></div></div>
+      <div class="plan-grid">
+        <article class="plan-card"><span>WEEK 01</span><h3>Foundation</h3><p>Posture, keyboard पहचान, home row, basic letters और accuracy की आदत।</p><b>लक्ष्य: 90%+ accuracy</b></article>
+        <article class="plan-card"><span>WEEK 02</span><h3>Control</h3><p>Words, short sentences, numbers, punctuation, हिंदी मात्रा और संयुक्त अक्षर।</p><b>लक्ष्य: बिना देखे अभ्यास</b></article>
+        <article class="plan-card"><span>WEEK 03</span><h3>Fluency</h3><p>Paragraph, mixed language, timed tests और weak-key drills।</p><b>लक्ष्य: स्थिर गति</b></article>
+        <article class="plan-card"><span>WEEK 04</span><h3>Professional</h3><p>सरकारी पत्र, आदेश, नोटिस, रिपोर्ट, तालिका और proofreading।</p><b>लक्ष्य: 95%+ accuracy</b></article>
+      </div>
+      <div class="office-sample panel"><span class="eyebrow">PROFESSIONAL CHALLENGE</span><h3>कार्यालय जिला निर्वाचन अधिकारी, जिला ______ (राजस्थान)</h3><p><b>विषय:</b> निर्वाचन कार्य हेतु कार्मिकों की ड्यूटी लगाए जाने के संबंध में।</p><p>उपर्युक्त विषयान्तर्गत निर्देशित किया जाता है कि संलग्न सूची में अंकित कार्मिक निर्धारित दिनांक एवं समय पर कार्यालय में उपस्थित होकर सौंपे गए दायित्वों का निर्वहन सुनिश्चित करें। अनुपस्थिति की स्थिति में नियमानुसार कार्यवाही की जाएगी।</p><p class="signature">उप जिला निर्वाचन अधिकारी<br>जिला ______ (राजस्थान)</p></div>
+    </section>
+
+    <footer><strong>Typing Master AI</strong><span>Practice daily • Accuracy first • Speed follows</span><small>आपकी प्रगति इसी browser के local storage में सेव होती है।</small></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
